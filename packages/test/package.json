@@ -1,0 +1,26 @@
+{
+  "name": "@eywaria-tpl-game/test",
+  "version": "1.0.0",
+  "description": "The only package that owns test files — the game rules, the eywarian contract, and the client bootstrap",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@eywaria-libs/ui-integrations": "workspace:*",
+    "@eywaria/eywaria-client-solidjs": "workspace:*",
+    "@eywaria/eywarian-core": "workspace:*",
+    "@eywaria-tpl-game/client": "workspace:*",
+    "@eywaria-tpl-game/core": "workspace:*",
+    "@eywaria-tpl-game/eywarian": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.21",
+    "typescript": "6.0.3",
+    "vitest": "4.1.7"
+  }
+}

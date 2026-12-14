@@ -1,0 +1,35 @@
+{
+  "name": "@eywaria-tpl-game/app",
+  "version": "1.0.0",
+  "description": "Browser entry for the canvas game — Vite, the SolidJS shell, and the 2D renderer over the core run, on the container's canvas layer and game clock",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@eywaria-libs/design-systems": "workspace:*",
+    "@eywaria-libs/game-engine": "workspace:*",
+    "@eywaria-libs/icons": "workspace:*",
+    "@eywaria-libs/matrix-engine": "workspace:*",
+    "@eywaria-libs/ui-integrations": "workspace:*",
+    "@eywaria-libs/ui-library": "workspace:*",
+    "@eywaria-libs/ui-prebuilt": "workspace:*",
+    "@eywaria/eywaria-client-solidjs": "workspace:*",
+    "@eywaria-tpl-game/client": "workspace:*",
+    "@eywaria-tpl-game/core": "workspace:*",
+    "@eywaria-tpl-game/eywarian": "workspace:*",
+    "@solidjs/router": "1.0.0",
+    "solid-js": "1.9.15"
+  },
+  "devDependencies": {
+    "@eywaria-libs/eywarian-vite": "workspace:*",
+    "@types/node": "22.15.21",
+    "typescript": "6.0.3",
+    "vite": "8.0.14",
+    "vite-plugin-solid": "2.11.0"
+  }
+}
